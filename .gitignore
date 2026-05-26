@@ -23,3 +23,6 @@ wheels/
 *.crt
 .env.production
 .env.local
+
+# Local hackathon staging (subagent docs, drafts, notes — never push)
+.hackathon/
